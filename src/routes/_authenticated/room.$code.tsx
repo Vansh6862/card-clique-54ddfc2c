@@ -133,7 +133,7 @@ function RoomLobby() {
       const { error } = await supabase.from("game_rounds").insert({
         room_id: room.id,
         round_number: 1,
-        status: "in_progress",
+        status: "active",
         boot_amount: room.boot_amount,
         started_at: new Date().toISOString(),
       });
