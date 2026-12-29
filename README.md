@@ -4,7 +4,6 @@ Build a responsive multiplayer card-game web app called 3 Patti. It will use Sup
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://card-clique.lovable.app
 
 ## Build with Lovable
 
